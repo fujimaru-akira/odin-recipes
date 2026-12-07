@@ -1,0 +1,39 @@
+.recipe-page a {
+  display: block;
+  text-align: left;
+}
+.recipe-page h1 {
+  text-align: center;
+}
+.recipe-page p {
+  line-height: 1.7;
+  font-size: 20px;
+}
+.recipe-page li {
+  line-height: 1.7;
+  font-size: 20px;
+}
+.recipe-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 20px;
+}
+.recipe-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+.recipe-image {
+  flex: 1;
+  min-width: 0;
+}
+.recipe-content {
+  flex: 1;
+  min-width: 0;
+}
+.recipe-content {
+  margin-bottom: 24px;
+  line-height: 1.6;
+}

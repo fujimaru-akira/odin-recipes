@@ -1,0 +1,38 @@
+.recipe-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 20px;
+}
+.recipe-image {
+  flex: 1;
+  min-width: 0;
+}
+.recipe-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+.recipe-content {
+  flex: 1;
+  min-width: 0;
+}
+.recipe-content section {
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+.recipe-container p,
+.recipe-container li {
+  line-height: 1.7;
+  font-size: 20px;
+}
+@media (max-width: 768px) {
+  .recipe-container {
+    flex-direction: column;
+  }
+  .recipe-content,
+  .recipe-image {
+    width: 100%;
+  }
+}

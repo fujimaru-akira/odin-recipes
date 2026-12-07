@@ -1,0 +1,29 @@
+.recipe-page {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+.recipe-page h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  margin-top: -30px;
+}
+.recipe-page a {
+  display: block;
+  text-align: right;
+}
+.recipe-container {
+  margin: 25px 0;
+  text-align: center;
+}
+.recipe-container img {
+  border-radius: 20px;
+  margin-top: -30px;
+}
+
+.recipe-page p,
+.recipe-page li {
+  line-height: 1.7;
+  font-size: 20px;
+}
